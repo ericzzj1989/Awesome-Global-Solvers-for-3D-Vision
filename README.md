@@ -374,6 +374,7 @@ If you find our survey helpful for your research, please consider citing:
 |:----:|:------|:------|:------|
 | 2010 | Image Vis. Comput. | Optimal Non-Iterative Pose Estimation via Convex Relaxation | [[Paper](https://www.sciencedirect.com/science/article/pii/S0262885610000442)] |
 | 2023 | JMIV | CvxPnPL: A Unified Convex Solution to the Absolute Pose Estimation Problem from Point and Line Correspondences | [[Paper](https://arxiv.org/pdf/1907.10545)] [[Code](https://github.com/SergioRAgostinho/cvxpnpl)] |
+| 2026 | arXiv | PnP*: A certifiable solver for Perspective-n-Point | [[Paper](https://arxiv.org/pdf/2610.31797)] [[Code](https://github.com/doggydoggy0101/pnp-star)] |
 
 #### Moment-SOS Relaxation for PnP
 
