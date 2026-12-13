@@ -628,7 +628,7 @@ If you find our survey helpful for your research, please consider citing:
 | 2017 | ICRA | Initialization of 3D Pose Graph Optimization Using Lagrangian Duality | [[Paper](https://mapir.isa.uma.es/jbriales/publications/ICRA17+supp.pdf)] |
 | 2017 | RAL | Cartan-Sync: Fast and Global SE(d)-Synchronization | [[Paper](https://mapir.isa.uma.es/jbriales/publications/RAL17+supp.pdf)] [[Code](https://bitbucket.org/jesusbriales/cartan-sync/src)] |
 | 2018 | RAL | Convex Relaxations for Pose Graph Optimization With Outliers | [[Paper](https://arxiv.org/pdf/1801.02112)] |
-| 2019 | IROS | CPL-Sync: Efficient and Guaranteed Planar Pose Graph Optimization Using the Complex Number Representation | [[Paper](https://par.nsf.gov/servlets/purl/10178619)] [[Code](https://github.com/fantaosha/CPL-Sync)] |
+| 2019 | IROS | CPL-Sync: Efficient and Guaranteed Planar Pose Graph Optimization Using the Complex Number Representation | [[Paper](https://murpheylab.github.io/pdfs/2019IROSFaWaRuMu.pdf)] [[Code](https://github.com/fantaosha/CPL-Sync)] |
 | 2019 | RAL | Modeling Perceptual Aliasing in SLAM via Discrete-Continuous Graphical Models | [[Paper](https://arxiv.org/pdf/1810.11692)] |
 | 2019 | IJRR | SE-Sync: A Certifiably Correct Algorithm for Synchronization over the Special Euclidean Group | [[Paper](https://arxiv.org/pdf/1612.07386)] [[Code](https://github.com/david-m-rosen/SE-Sync)] |
 | 2019 | TRO | Distributed Certifiably Correct Pose-Graph Optimization | [[Paper](https://arxiv.org/pdf/1911.03721)] [[Code](https://github.com/mit-acl/dpgo)] |
