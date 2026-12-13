@@ -624,7 +624,7 @@ If you find our survey helpful for your research, please consider citing:
 | 2015 | ICRA | Duality-based verification techniques for 2D SLAM | [[Paper](https://www.dropbox.com/scl/fi/pbpjk3s814eld9ugzsell/2015c-ICRA-duality2D.pdf)] |
 | 2016 | IROS | Fast Global Optimality Verification in 3D SLAM | [[Paper](https://mapir.isa.uma.es/jbriales/publications/IROS16.pdf)] [[Code](https://github.com/jbriales/PGO-LagInit)] |
 | 2016 | SOIA | Lagrangian Duality in Complex Pose Graph Optimization | [[Paper](https://link.springer.com/chapter/10.1007/978-3-319-42056-1_5)] |
-| 2016 | TRO | Planar Pose Graph Optimization: Duality, Optimal Solutions, and Verification | [[Paper](https://dellaert.github.io/files/Carlone16tro.pdf)] |
+| 2016 | TRO | Planar Pose Graph Optimization: Duality, Optimal Solutions, and Verification | [[Paper](https://ieeexplore.ieee.org/document/7470464)] |
 | 2017 | ICRA | Initialization of 3D Pose Graph Optimization Using Lagrangian Duality | [[Paper](https://mapir.isa.uma.es/jbriales/publications/ICRA17+supp.pdf)] |
 | 2017 | RAL | Cartan-Sync: Fast and Global SE(d)-Synchronization | [[Paper](https://mapir.isa.uma.es/jbriales/publications/RAL17+supp.pdf)] [[Code](https://bitbucket.org/jesusbriales/cartan-sync/src)] |
 | 2018 | RAL | Convex Relaxations for Pose Graph Optimization With Outliers | [[Paper](https://arxiv.org/pdf/1801.02112)] |
