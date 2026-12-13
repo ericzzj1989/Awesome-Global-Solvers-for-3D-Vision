@@ -632,6 +632,7 @@ If you find our survey helpful for your research, please consider citing:
 | 2019 | RAL | Modeling Perceptual Aliasing in SLAM via Discrete-Continuous Graphical Models | [[Paper](https://arxiv.org/pdf/1810.11692)] |
 | 2019 | IJRR | SE-Sync: A Certifiably Correct Algorithm for Synchronization over the Special Euclidean Group | [[Paper](https://arxiv.org/pdf/1612.07386)] [[Code](https://github.com/david-m-rosen/SE-Sync)] |
 | 2019 | TRO | Distributed Certifiably Correct Pose-Graph Optimization | [[Paper](https://arxiv.org/pdf/1911.03721)] [[Code](https://github.com/mit-acl/dpgo)] |
+| 2020 | TRO | CPL-SLAM: Efficient and Certifiably Correct Planar Graph-Based SLAM Using the Complex Number Representation | [[Paper](https://arxiv.org/pdf/2007.06708)] [[Code](https://github.com/MurpheyLab/CPL-SLAM)] |
 | 2023 | RAL | An Efficient Global Optimality Certificate for Landmark-Based SLAM | [[Paper](https://arxiv.org/pdf/2206.12961)] |
 | 2024 | RAL | SIM-Sync: From Certifiably Optimal Synchronization over the 3D Similarity Group to Scene Reconstruction with Learned Depth | [[Paper](https://arxiv.org/pdf/2309.05184)] |
 | 2024 | TRO | Certifiably Correct Range-Aided SLAM | [[Paper](https://arxiv.org/pdf/2302.11614)] [[Code](https://github.com/MarineRoboticsGroup/cora)] |
