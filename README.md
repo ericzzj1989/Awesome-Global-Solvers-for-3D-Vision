@@ -619,7 +619,7 @@ If you find our survey helpful for your research, please consider citing:
 |:----:|:------|:------|:------|
 | 2012 | IROS | A Convex Optimization based Approach for Pose SLAM Problems | [[Paper](https://ieeexplore.ieee.org/document/6385742)] |
 | 2015 | IROS | Lagrangian Duality in 3D SLAM: Verification Techniques and Optimal Solutions | [[Paper](https://arxiv.org/pdf/1506.00746)] |
-| 2015 | RSS  | On the Inclusion of Determinant Constraints in Lagrangian Duality for 3D SLAM | [[Paper](https://www.yasirlatif.info/movingsensors/cameraReady/paper08.pdf)] |
+| 2015 | RSS  | On the Inclusion of Determinant Constraints in Lagrangian Duality for 3D SLAM | [[Paper](https://david-m-rosen.github.io/publication/determinant-rss/Determinant-RSS.pdf)] |
 | 2015 | arXiv | Pose Graph Optimization in the Complex Domain: Lagrangian Duality, Conditions For Zero Duality Gap, and Optimal Solutions | [[Paper](https://arxiv.org/pdf/1505.03437)] [[Code](https://github.com/alpErenSari/poseGraphProject)] |
 | 2015 | ICRA | Duality-based verification techniques for 2D SLAM | [[Paper](https://www.dropbox.com/scl/fi/pbpjk3s814eld9ugzsell/2015c-ICRA-duality2D.pdf)] |
 | 2016 | IROS | Fast Global Optimality Verification in 3D SLAM | [[Paper](https://mapir.isa.uma.es/jbriales/publications/IROS16.pdf)] [[Code](https://github.com/jbriales/PGO-LagInit)] |
